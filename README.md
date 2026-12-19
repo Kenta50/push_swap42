@@ -1,4 +1,4 @@
-*This project has been created as part of the 42 curriculum by franpena. kserpas*
+*This project has been created as part of the 42 curriculum by franpena. & kserpas*
 # push_swap
 
 *Because swap_push isn't as natural.*
